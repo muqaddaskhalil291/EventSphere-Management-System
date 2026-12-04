@@ -1,0 +1,113 @@
+.ex-header {
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 var(--space-8);
+  background-color: var(--color-bg);
+  border-bottom: 1px solid var(--color-border);
+  flex-shrink: 0;
+}
+
+@media (max-width: 1024px) { .ex-header { padding: 0 var(--space-4); } }
+
+.ex-header-left {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.ex-header-menu-btn {
+  display: none;
+  background: none;
+  border: none;
+  color: var(--color-text-secondary);
+  cursor: pointer;
+}
+
+@media (max-width: 1024px) {
+  .ex-header-menu-btn { display: flex; align-items: center; }
+}
+
+.ex-header-breadcrumbs {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-sm);
+}
+
+.ex-breadcrumb-root { color: var(--color-text-muted); }
+.ex-breadcrumb-sep { color: var(--color-border); }
+.ex-breadcrumb-current { color: var(--color-text-primary); font-weight: 600; }
+
+.ex-header-right {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.ex-header-icon-btn {
+  position: relative;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--color-bg-input);
+  border: 1px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  text-decoration: none;
+}
+
+.ex-header-icon-btn:hover {
+  color: var(--color-accent);
+  border-color: var(--color-accent);
+}
+
+.ex-header-notif-dot {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--color-error);
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ex-header-user {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.ex-header-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-md);
+  background: var(--gradient-accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-weight: 700;
+  font-size: var(--text-sm);
+}
+
+.ex-header-company {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+@media (max-width: 640px) {
+  .ex-header-company { display: none; }
+}

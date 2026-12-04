@@ -1,0 +1,46 @@
+.at-header {
+  height: 72px; display: flex; align-items: center; justify-content: space-between;
+  padding: 0 var(--space-8);
+  background-color: var(--color-bg);
+  border-bottom: 1px solid var(--color-border);
+  flex-shrink: 0;
+}
+@media (max-width: 1024px) { .at-header { padding: 0 var(--space-4); } }
+
+.at-header-left { display: flex; align-items: center; gap: var(--space-4); }
+.at-header-menu-btn { display: none; background: none; border: none; color: var(--color-text-secondary); cursor: pointer; }
+@media (max-width: 1024px) { .at-header-menu-btn { display: flex; align-items: center; } }
+
+.at-header-breadcrumbs { display: flex; align-items: center; gap: var(--space-2); font-size: var(--text-sm); }
+.at-breadcrumb-root { color: var(--color-text-muted); }
+.at-breadcrumb-sep { color: var(--color-border); }
+.at-breadcrumb-current { color: var(--color-text-primary); font-weight: 600; }
+
+.at-header-right { display: flex; align-items: center; gap: var(--space-4); }
+
+.at-header-icon-btn {
+  position: relative; width: 36px; height: 36px; border-radius: 50%;
+  background: var(--color-bg-input); border: 1px solid var(--color-border);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--color-text-secondary); cursor: pointer;
+  transition: all 0.15s ease; text-decoration: none;
+}
+.at-header-icon-btn:hover { color: #A78BFA; border-color: #A78BFA; }
+
+.at-header-badge {
+  position: absolute; top: -4px; right: -4px;
+  width: 18px; height: 18px; border-radius: 50%;
+  background: var(--color-error); color: #fff;
+  font-size: 10px; font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+}
+
+.at-header-user { display: flex; align-items: center; gap: var(--space-2); }
+.at-header-avatar {
+  width: 32px; height: 32px; border-radius: var(--radius-md);
+  background: linear-gradient(135deg, #7C3AED, #A78BFA);
+  display: flex; align-items: center; justify-content: center;
+  color: #fff; font-weight: 700; font-size: var(--text-sm);
+}
+.at-header-name { font-size: var(--text-sm); font-weight: 600; color: var(--color-text-primary); }
+@media (max-width: 640px) { .at-header-name { display: none; } }

@@ -1,0 +1,306 @@
+export const events = [
+  {
+    id: "1",
+    title: "TechExpo 2026",
+    subtitle: "The Future of Technology & Innovation",
+    date: "2026-09-15",
+    endDate: "2026-09-17",
+    time: "09:00 AM",
+    location: "Dubai World Trade Centre",
+    city: "Dubai",
+    country: "UAE",
+    category: "Technology",
+    theme: "Innovation & AI",
+    description:
+      "TechExpo 2026 is the region's premier technology exposition, bringing together industry leaders, innovators, and thought-leaders from over 50 countries. Explore cutting-edge innovations in AI, robotics, cybersecurity, and sustainable tech.",
+    fullDescription:
+      "TechExpo 2026 is the region's premier technology exposition bringing together industry leaders, innovators, and thought-leaders from over 50 countries. Explore cutting-edge innovations in AI, robotics, cybersecurity, and sustainable technology. Over 500 exhibitors, 100+ keynote sessions, and unparalleled networking opportunities make this the must-attend event of the year.",
+    highlights: [
+      "500+ Exhibitors from 50+ countries",
+      "100+ Keynote sessions & workshops",
+      "AI & Robotics live demonstrations",
+      "Startup Pitch Competition with $1M prize",
+      "Exclusive VIP Networking Lounge",
+      "International Awards Ceremony",
+    ],
+    image: null,
+    color: "#4F46E5",
+    attendees: 25000,
+    exhibitors: 500,
+    status: "upcoming",
+    registrationOpen: true,
+    schedule: [
+      {
+        day: "Day 1 — September 15",
+        sessions: [
+          { time: "09:00 AM", title: "Opening Ceremony & Keynote", speaker: "Dr. Ahmed Al-Rashid, CEO TechVentures" },
+          { time: "11:00 AM", title: "AI in Business: The Next Frontier", speaker: "Panel Discussion" },
+          { time: "02:00 PM", title: "Cybersecurity in a Connected World", speaker: "Sarah Mitchell, CTO SecureNet" },
+          { time: "04:00 PM", title: "Networking & Expo Hall Opening", speaker: "" },
+        ],
+      },
+      {
+        day: "Day 2 — September 16",
+        sessions: [
+          { time: "09:00 AM", title: "Robotics & Automation: Industry 5.0", speaker: "Prof. Liu Wei, MIT" },
+          { time: "11:00 AM", title: "Startup Pitch Competition Finals", speaker: "" },
+          { time: "02:00 PM", title: "Sustainable Tech for Tomorrow", speaker: "Emma Johansson, GreenTech EU" },
+          { time: "05:00 PM", title: "Gala Dinner & Awards Ceremony", speaker: "" },
+        ],
+      },
+      {
+        day: "Day 3 — September 17",
+        sessions: [
+          { time: "10:00 AM", title: "Workshop: Building AI Products", speaker: "Dr. Karim Hassan" },
+          { time: "12:00 PM", title: "Future of Work Summit", speaker: "Multiple Speakers" },
+          { time: "03:00 PM", title: "Closing Keynote & Next Steps", speaker: "Organizing Committee" },
+        ],
+      },
+    ],
+    exhibitorPreviews: [
+      { name: "NovaTech Systems", category: "AI & ML", country: "USA" },
+      { name: "RoboCore Industries", category: "Robotics", country: "Japan" },
+      { name: "CloudSphere Inc.", category: "Cloud Computing", country: "UK" },
+      { name: "GreenWave Energy", category: "Clean Energy", country: "Germany" },
+      { name: "DataVault Security", category: "Cybersecurity", country: "Israel" },
+      { name: "QuantumLeap Labs", category: "Quantum Computing", country: "USA" },
+    ],
+  },
+  {
+    id: "2",
+    title: "Global Health Summit",
+    subtitle: "Advancing Healthcare for All",
+    date: "2026-10-05",
+    endDate: "2026-10-07",
+    time: "08:30 AM",
+    location: "ExCeL London",
+    city: "London",
+    country: "UK",
+    category: "Healthcare",
+    theme: "Medical Innovation",
+    description:
+      "Bringing together healthcare professionals, pharmaceutical leaders, and medical innovators from around the world to address the future of global health.",
+    fullDescription:
+      "The Global Health Summit 2026 is an unparalleled gathering of the world's top healthcare minds. From breakthrough pharmaceuticals to digital health solutions, this summit covers the full spectrum of modern medicine. Attend specialized clinics, workshops, and plenary sessions that address real-world healthcare challenges.",
+    highlights: [
+      "300+ healthcare exhibitors",
+      "Live surgical demonstrations via VR",
+      "Digital Health Innovation Awards",
+      "WHO & UN Special Sessions",
+      "Medical Research Poster Exhibition",
+      "B2B Meeting Platform",
+    ],
+    image: null,
+    color: "#0891B2",
+    attendees: 18000,
+    exhibitors: 300,
+    status: "upcoming",
+    registrationOpen: true,
+    schedule: [
+      {
+        day: "Day 1 — October 5",
+        sessions: [
+          { time: "08:30 AM", title: "Welcome Address & WHO Keynote", speaker: "Dr. Maria Santos, WHO" },
+          { time: "10:30 AM", title: "Precision Medicine: Personalized Care", speaker: "Prof. James Park, Harvard" },
+          { time: "02:00 PM", title: "Digital Health Transformation", speaker: "Panel Discussion" },
+          { time: "04:30 PM", title: "Networking Reception", speaker: "" },
+        ],
+      },
+    ],
+    exhibitorPreviews: [
+      { name: "BioGenix Pharma", category: "Pharmaceuticals", country: "USA" },
+      { name: "MediTech Innovations", category: "Medical Devices", country: "Germany" },
+      { name: "HealthAI Labs", category: "Digital Health", country: "Israel" },
+    ],
+  },
+  {
+    id: "3",
+    title: "Sustainability World Expo",
+    subtitle: "Building a Greener Tomorrow",
+    date: "2026-11-20",
+    endDate: "2026-11-22",
+    time: "10:00 AM",
+    location: "Messe Frankfurt",
+    city: "Frankfurt",
+    country: "Germany",
+    category: "Sustainability",
+    theme: "Green Future",
+    description:
+      "The world's largest sustainability exposition showcasing renewable energy, eco-innovations, and climate solutions from global leaders committed to a greener planet.",
+    fullDescription:
+      "Sustainability World Expo 2026 is the definitive global platform for sustainability and clean energy innovations. Discover groundbreaking solutions in solar, wind, hydrogen, circular economy, and biodiversity preservation. Connect with policymakers, researchers, and industry leaders driving meaningful change.",
+    highlights: [
+      "400+ sustainability-focused exhibitors",
+      "Climate Policy Roundtables",
+      "Green Innovation Challenge",
+      "Carbon Neutral Venue Operations",
+      "Youth Climate Leaders Program",
+      "Live Green Building Showcase",
+    ],
+    image: null,
+    color: "#059669",
+    attendees: 22000,
+    exhibitors: 400,
+    status: "upcoming",
+    registrationOpen: true,
+    schedule: [
+      {
+        day: "Day 1 — November 20",
+        sessions: [
+          { time: "10:00 AM", title: "Opening: Global Climate Action", speaker: "EU Climate Commissioner" },
+          { time: "12:00 PM", title: "Renewable Energy: State of the Art", speaker: "Panel Discussion" },
+          { time: "03:00 PM", title: "Circular Economy Workshop", speaker: "Dr. Elena Müller" },
+        ],
+      },
+    ],
+    exhibitorPreviews: [
+      { name: "SolarTech GmbH", category: "Solar Energy", country: "Germany" },
+      { name: "WindForce Energy", category: "Wind Power", country: "Denmark" },
+      { name: "EcoBuild Solutions", category: "Green Building", country: "Netherlands" },
+    ],
+  },
+  {
+    id: "4",
+    title: "FinTech Innovation Forum",
+    subtitle: "Reshaping the Financial Landscape",
+    date: "2026-12-08",
+    endDate: "2026-12-10",
+    time: "09:00 AM",
+    location: "Marina Bay Sands",
+    city: "Singapore",
+    country: "Singapore",
+    category: "Finance",
+    theme: "Digital Finance",
+    description:
+      "Asia's premier fintech event connecting banks, startups, regulators, and investors to shape the future of global finance through technology and innovation.",
+    fullDescription:
+      "The FinTech Innovation Forum 2026 is Asia's most influential gathering of financial technology leaders. From blockchain and DeFi to embedded finance and regulatory technology, explore the full breadth of modern finance. Network with VCs, central bank officials, and leading fintech CEOs.",
+    highlights: [
+      "250+ fintech exhibitors",
+      "Central Bank Innovation Lab",
+      "Crypto & DeFi Summit",
+      "$5M Investor Pitch Competition",
+      "RegTech Compliance Workshop",
+      "Asia Fintech Awards 2026",
+    ],
+    image: null,
+    color: "#D97706",
+    attendees: 15000,
+    exhibitors: 250,
+    status: "upcoming",
+    registrationOpen: true,
+    schedule: [
+      {
+        day: "Day 1 — December 8",
+        sessions: [
+          { time: "09:00 AM", title: "Keynote: The Future of Money", speaker: "MAS Governor" },
+          { time: "11:00 AM", title: "DeFi & Web3 Banking", speaker: "Panel Discussion" },
+          { time: "02:00 PM", title: "AI in Risk Management", speaker: "Dr. Priya Sharma, JPMorgan" },
+        ],
+      },
+    ],
+    exhibitorPreviews: [
+      { name: "PaySphere Asia", category: "Payments", country: "Singapore" },
+      { name: "BlockLedger Inc.", category: "Blockchain", country: "USA" },
+      { name: "RegTech Solutions", category: "Compliance Tech", country: "UK" },
+    ],
+  },
+  {
+    id: "5",
+    title: "Creative Industries Expo",
+    subtitle: "Where Creativity Meets Commerce",
+    date: "2027-01-15",
+    endDate: "2027-01-17",
+    time: "10:00 AM",
+    location: "Jacob K. Javits Center",
+    city: "New York",
+    country: "USA",
+    category: "Creative",
+    theme: "Arts & Media",
+    description:
+      "The premier platform for creative professionals in design, media, advertising, gaming, and entertainment to showcase innovations and forge industry partnerships.",
+    fullDescription:
+      "Creative Industries Expo 2027 celebrates the intersection of creativity and technology. Whether you're in advertising, game development, film production, or graphic design — this expo brings together the brightest creative minds and the tools that empower them.",
+    highlights: [
+      "350+ creative exhibitors",
+      "Live Design Challenges",
+      "Gaming & XR Showcase",
+      "Film & Animation Festival",
+      "Creative Technology Awards",
+      "Portfolio Review Sessions",
+    ],
+    image: null,
+    color: "#7C3AED",
+    attendees: 20000,
+    exhibitors: 350,
+    status: "upcoming",
+    registrationOpen: false,
+    schedule: [
+      {
+        day: "Day 1 — January 15",
+        sessions: [
+          { time: "10:00 AM", title: "Opening: The Creative Economy", speaker: "Julia Chen, Creative Director" },
+          { time: "12:00 PM", title: "Future of Gaming & XR", speaker: "Panel Discussion" },
+          { time: "03:00 PM", title: "AI in Creative Workflows", speaker: "Marcus Johnson" },
+        ],
+      },
+    ],
+    exhibitorPreviews: [
+      { name: "PixelCraft Studios", category: "Game Development", country: "USA" },
+      { name: "Adobe Creative", category: "Design Software", country: "USA" },
+      { name: "XR Immersive Labs", category: "Extended Reality", country: "Canada" },
+    ],
+  },
+  {
+    id: "6",
+    title: "Smart Cities Forum",
+    subtitle: "Engineering Urban Futures",
+    date: "2027-02-20",
+    endDate: "2027-02-22",
+    time: "09:00 AM",
+    location: "Tokyo International Forum",
+    city: "Tokyo",
+    country: "Japan",
+    category: "Urban Tech",
+    theme: "Smart Infrastructure",
+    description:
+      "Exploring IoT, urban mobility, intelligent infrastructure, and data-driven governance to build the cities of tomorrow.",
+    fullDescription:
+      "Smart Cities Forum 2027 brings together urban planners, tech companies, government officials, and civic leaders to collaborate on building more connected, efficient, and livable cities. Explore smart traffic management, IoT infrastructure, AI-driven public services, and sustainable urban design.",
+    highlights: [
+      "200+ smart city exhibitors",
+      "Urban Mobility Innovation Showcase",
+      "Government & Public Sector Sessions",
+      "Smart Building Live Demos",
+      "IoT Hackathon",
+      "City of the Future Awards",
+    ],
+    image: null,
+    color: "#0F766E",
+    attendees: 12000,
+    exhibitors: 200,
+    status: "upcoming",
+    registrationOpen: false,
+    schedule: [
+      {
+        day: "Day 1 — February 20",
+        sessions: [
+          { time: "09:00 AM", title: "Opening: Vision for Smart Cities", speaker: "Tokyo Governor" },
+          { time: "11:00 AM", title: "IoT Infrastructure at Scale", speaker: "Hiroshi Tanaka, NTT" },
+          { time: "02:00 PM", title: "Urban Mobility Revolution", speaker: "Panel Discussion" },
+        ],
+      },
+    ],
+    exhibitorPreviews: [
+      { name: "UrbanSense Systems", category: "IoT Infrastructure", country: "Japan" },
+      { name: "MobileTech GmbH", category: "Urban Mobility", country: "Germany" },
+      { name: "CityAI Labs", category: "AI Governance", country: "Singapore" },
+    ],
+  },
+];
+
+export const getEventById = (id) => events.find((e) => e.id === id);
+
+export const categories = ["All", "Technology", "Healthcare", "Sustainability", "Finance", "Creative", "Urban Tech"];
+
+export const locations = ["All", "Dubai", "London", "Frankfurt", "Singapore", "New York", "Tokyo"];

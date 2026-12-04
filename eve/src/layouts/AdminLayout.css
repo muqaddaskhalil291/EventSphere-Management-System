@@ -1,0 +1,27 @@
+.admin-layout {
+  display: flex;
+  min-height: 100vh;
+  background-color: var(--color-bg);
+  overflow: hidden;
+}
+
+.admin-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0; /* Important for truncating nested elements */
+  height: 100vh;
+}
+
+.admin-content {
+  flex: 1;
+  padding: var(--space-6) var(--space-8);
+  overflow-y: auto;
+  background-color: var(--color-bg);
+}
+
+@media (max-width: 1024px) {
+  .admin-content {
+    padding: var(--space-4) var(--space-4);
+  }
+}

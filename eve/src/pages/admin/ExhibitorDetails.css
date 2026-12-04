@@ -1,0 +1,135 @@
+.admin-ex-details-page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.details-header .title-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.big-avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-lg);
+  background: var(--gradient-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--text-2xl);
+  font-weight: 800;
+  color: #fff;
+}
+
+.status-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-top: var(--space-1);
+}
+
+.category-tag {
+  font-size: var(--text-xs);
+  color: var(--color-primary-light);
+  background-color: rgba(79, 70, 229, 0.05);
+  border: 1px solid rgba(79, 70, 229, 0.15);
+  padding: 2px 8px;
+  border-radius: var(--radius-md);
+  font-weight: 500;
+}
+
+.exhibitor-desc {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+  line-height: 1.7;
+}
+
+.contact-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  font-size: var(--text-sm);
+}
+
+.contact-item svg {
+  color: var(--color-accent);
+  margin-top: 2px;
+}
+
+.contact-label {
+  display: block;
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+}
+
+.contact-val {
+  color: var(--color-text-secondary);
+  font-weight: 500;
+}
+
+.contact-val.link {
+  color: var(--color-primary-light);
+  text-decoration: none;
+}
+
+.contact-val.link:hover {
+  text-decoration: underline;
+}
+
+.assigned-booth-alert {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  background-color: rgba(16, 185, 129, 0.05);
+  border: 1px solid rgba(16, 185, 129, 0.2);
+  border-radius: var(--radius-lg);
+  padding: var(--space-4);
+  color: #34d399;
+}
+
+.assigned-booth-alert h3 {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+.assigned-booth-alert p {
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+}
+
+.assign-booth-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.form-info {
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+}
+
+.assign-controls {
+  display: flex;
+  gap: var(--space-3);
+}
+
+.booth-select {
+  flex: 1;
+  background-color: var(--color-bg-input);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-2) var(--space-4);
+  color: var(--color-text-primary);
+  font-size: var(--text-sm);
+  outline: none;
+  cursor: pointer;
+}
